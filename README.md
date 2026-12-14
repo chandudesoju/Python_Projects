@@ -90,9 +90,9 @@ Python-Projects/
 ├── README.md
 ├── simple_calculator.py
 ├── cipher_guess.py
+├── atm_simulator.py
 ├── web_assistant.py
-├── voice_assistant.py
-└── atm_simulator.py
+└── voice_assistant.py
 ```
 
 ## Note
